@@ -4,6 +4,14 @@ Turn a letter, symbol, or short monogram into a 3D-printable pottery stamp using
 
 **[Download Claytype for Windows x64](https://github.com/havengames-br/Claytype/raw/refs/heads/main/release/Claytype.exe)** (47.4 MiB) ? [Run from source](#run-from-source) ? [Build the Windows executable](#build-the-windows-executable)
 
+## Screenshots
+
+![Claytype showing a mirrored Georgia Bold R on a round stamp, with font and dimension controls](docs/screenshots/round-stamp.png)
+
+| Clay impression | Optional handle |
+| --- | --- |
+| ![The same R facing the right way in the clay preview](docs/screenshots/clay-impression.png) | ![Square stamp with a tapered handle and an AB monogram in RuneScape UF](docs/screenshots/square-handle.png) |
+
 ## Windows download
 
 Save and open [Claytype.exe](release/Claytype.exe) on Windows 10 or 11 x64. This unsigned portable build runs locally without Python, an account, or an internet connection. It extracts its runtime to a temporary directory on launch. Windows may show a publisher warning.
