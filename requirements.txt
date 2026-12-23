@@ -1,0 +1,3 @@
+PySide6-Essentials==6.10.3
+numpy==2.4.6
+manifold3d==3.5.2
